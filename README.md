@@ -1,16 +1,56 @@
-## Hi there 👋
+# Meisam Khorshidi
 
-<!--
-**MeisamKhorshidi/MeisamKhorshidi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Robotics Software | Robot Learning | Engineering Research**
 
-Here are some ideas to get you started:
+I have a background in doctoral engineering research, computational
+modeling, and robotics research at the University of New Hampshire.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My technical interests include robotic manipulation, motion planning,
+model-based control, 3D perception, and learning-based robotic systems.
+
+## Technical Skills
+
+- **Programming:** Python, C++, MATLAB
+- **Robotics:** ROS 2, MuJoCo, kinematics, dynamics, inverse kinematics
+- **Planning:** RRT, RRT-Connect, collision detection, path optimization
+- **Control:** Trajectory generation, PD control, model-based torque control
+- **Perception:** RGB-D processing, point clouds, object localization
+- **Robot Learning:** Imitation learning, reinforcement learning,
+  Koopman-based dynamics modeling
+- **Development:** Git, Linux, NumPy, SciPy, Matplotlib, automated testing
+
+## Selected Robotics Projects
+
+### Motion Planning and Path Optimization
+Sampling-based motion planning for a 7-DOF Franka FR3 manipulator,
+including collision checking, path shortcutting, and comparative
+evaluation of RRT and RRT-Connect across 120 simulation trials.
+
+### Trajectory Generation and Control
+Quintic trajectory generation and model-based torque control.
+Path optimization reduced reference execution duration from
+8.09 to 4.97 seconds, with a tracking RMSE of 1.56 mm
+using the compensated controller in simulation.
+
+### RGB-D Robot Perception
+3D point-cloud reconstruction, geometric sampling, object localization,
+and wrist-camera transformations. Top-surface localization reduced
+center estimation error from 17.95 to 3.15 mm in a shifted-object
+simulation scenario.
+
+### Vision-Guided Robotic Manipulation
+RGB-D object localization, Cartesian motion planning, inverse
+kinematics, grasping, and contact-aware pick-and-place execution.
+Successful simulation trials achieved final placement errors
+between 2.52 and 2.75 mm.
+
+## Research Interests
+
+- Robot learning and autonomous manipulation
+- Learning-based dynamics and world models
+- Perception-driven planning and control
+- Safe and reliable robotic systems
+
+## Professional Interests
+
+Open to robotics software engineering and robotics research opportunities.
