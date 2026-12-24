@@ -2,6 +2,8 @@
 
 **Robotics Software | Robot Learning | Engineering Research**
 
+[Personal Website](https://meisamk.com/) | [LinkedIn](https://www.linkedin.com/in/meisamkhorshidi96/)
+
 I have a background in doctoral engineering research, computational
 modeling, and robotics research at the University of New Hampshire.
 
